@@ -1,0 +1,55 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Grocy",
+        "description": "Enter the connection details for your Grocy instance.",
+        "data": {
+          "base_url": "Grocy base URL (e.g. http://homeassistant.local:9192)",
+          "api_key": "Grocy API key",
+          "verify_ssl": "Verify SSL certificate"
+        }
+      },
+      "defaults": {
+        "title": "Defaults",
+        "description": "Used as a fallback whenever a new product is quick-added from an unrecognized barcode scan.",
+        "data": {
+          "default_location_id": "Default storage location",
+          "default_qu_id": "Default quantity unit",
+          "expiring_soon_days": "Days before best-before date counts as \"expiring soon\""
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Grocy rejected the API key.",
+      "cannot_connect": "Could not reach Grocy at that address."
+    },
+    "abort": {
+      "already_configured": "This Grocy instance is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Connect to Grocy",
+        "data": {
+          "base_url": "Grocy base URL",
+          "api_key": "Grocy API key",
+          "verify_ssl": "Verify SSL certificate"
+        }
+      },
+      "defaults": {
+        "title": "Defaults",
+        "data": {
+          "default_location_id": "Default storage location",
+          "default_qu_id": "Default quantity unit",
+          "expiring_soon_days": "Days before best-before date counts as \"expiring soon\""
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Grocy rejected the API key.",
+      "cannot_connect": "Could not reach Grocy at that address."
+    }
+  }
+}

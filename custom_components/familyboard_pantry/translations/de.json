@@ -1,0 +1,55 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Mit Grocy verbinden",
+        "description": "Gib die Verbindungsdaten deiner Grocy-Instanz ein.",
+        "data": {
+          "base_url": "Grocy-Basis-URL (z. B. http://homeassistant.local:9192)",
+          "api_key": "Grocy-API-Schlüssel",
+          "verify_ssl": "SSL-Zertifikat prüfen"
+        }
+      },
+      "defaults": {
+        "title": "Standardwerte",
+        "description": "Wird als Fallback verwendet, wenn beim Scannen eines unbekannten Barcodes schnell ein neues Produkt angelegt wird.",
+        "data": {
+          "default_location_id": "Standard-Lagerort",
+          "default_qu_id": "Standard-Mengeneinheit",
+          "expiring_soon_days": "Tage vor dem MHD, ab denen \"bald ablaufend\" gilt"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Grocy hat den API-Schlüssel abgelehnt.",
+      "cannot_connect": "Grocy konnte unter dieser Adresse nicht erreicht werden."
+    },
+    "abort": {
+      "already_configured": "Diese Grocy-Instanz ist bereits konfiguriert."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Mit Grocy verbinden",
+        "data": {
+          "base_url": "Grocy-Basis-URL",
+          "api_key": "Grocy-API-Schlüssel",
+          "verify_ssl": "SSL-Zertifikat prüfen"
+        }
+      },
+      "defaults": {
+        "title": "Standardwerte",
+        "data": {
+          "default_location_id": "Standard-Lagerort",
+          "default_qu_id": "Standard-Mengeneinheit",
+          "expiring_soon_days": "Tage vor dem MHD, ab denen \"bald ablaufend\" gilt"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Grocy hat den API-Schlüssel abgelehnt.",
+      "cannot_connect": "Grocy konnte unter dieser Adresse nicht erreicht werden."
+    }
+  }
+}
